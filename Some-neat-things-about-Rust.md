@@ -3,6 +3,7 @@
 - Rust doesn't have exceptions. Uses lots of enums along with match statements, which ensure that every possible case is handled in code (e.g., error cases are not ignored, although they can be passed to the caller)
 - A variable can either have one mutable reference to it and no immutable references to it, or can have an arbitrary number of immutable references to it
 - Reference system ensures that the scenario of a null pointer being dereferenced will never arise
+- Rust does not actually have null, but it does provide the Option<T> enum which encodes the concept of a value either being present (Some<T>) or absent (None)
 - Borrow checker compares lifetimes the lifetime of a reference to the lifetime of the underlying value it refers to, to ensure references are always valid
 - Won't compile any code with the possibility of a dangling reference (e.g., function that returns a reference to local data)
 - Traits allow you to add type constraints to generics
