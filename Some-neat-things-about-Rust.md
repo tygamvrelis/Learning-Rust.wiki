@@ -1,0 +1,8 @@
+- Won't compile code that reads uninitialized variables
+- Variables and struct properties are immutable (read-only) by default
+- Rust doesn't have exceptions. Uses lots of enums along with match statements, which ensure that every possible case is handled in code (e.g., error cases are not ignored, although they can be passed to the caller)
+- Traits allow you to add type constraints to generics
+- Reference system ensures that the scenario of a null pointer being dereferenced will never arise
+- Borrow checker compares lifetimes the lifetime of a reference to the lifetime of the underlying value it refers to, to ensure references are always valid
+- Won't compile any code with the possibility of a dangling reference (e.g., function that returns a reference to local data)
+- Code snippets in documentation comments can be compiled and checked for correctness
