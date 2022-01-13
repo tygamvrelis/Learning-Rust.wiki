@@ -6,5 +6,7 @@
 - Rust does not actually have null, but it does provide the Option<T> enum which encodes the concept of a value either being present (Some<T>) or absent (None)
 - Borrow checker compares lifetimes the lifetime of a reference to the lifetime of the underlying value it refers to, to ensure references are always valid
 - Won't compile any code with the possibility of a dangling reference (e.g., function that returns a reference to local data)
+- Function return values that are references (or contain references) must be connected to (at least) one of the function's arguments using lifetimes. This makes sense, because a reference that is returned cannot being referred to data local to the function, thus it must be referring to some external data that was passed into it. Except for some special cases (lifetime elision rules), the Rust compiler cannot deduce the lifetimes with certainty, so they must be explicitly annotated
 - Traits allow you to add type constraints to generics
 - Code snippets in documentation comments can be compiled and checked for correctness
+- Unit tests go in the same file as the code they test, while integration tests go in a /tests folder next to /src. There are lots of command-line options when running `cargo test`, such as specifying a particular test by name or a particular set of tests by a substring their names have in common
