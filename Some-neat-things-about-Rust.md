@@ -14,3 +14,4 @@
 - Unit tests go in the same file as the code they test, while integration tests go in a /tests folder next to /src. There are lots of command-line options when running `cargo test`, such as specifying a particular test by name or a particular set of tests by a substring their names have in common
 - Publishing a crate to crates.io is an irreversible action: that code will be made available indefinitely
 - Multiple related crates that are developed in tandem can be managed using Cargo workspaces. A workspace is a set of packages sharing the same Cargo.lock and output directory
+- Cargo can be extended using custom commands, without having to modify Cargo. For example, you can use `cargo install` to install extensions and run them like built-in commands
