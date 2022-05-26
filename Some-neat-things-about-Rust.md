@@ -6,7 +6,7 @@
 - Rust does not actually have null, but it does provide the Option<T> enum which encodes the concept of a value either being present (Some<T>) or absent (None)
 - Borrow checker compares the lifetime of a reference to the lifetime of the underlying value it refers to, to ensure references are always valid
 - Won't compile any code with the possibility of a dangling reference (e.g., function that returns a reference to local data)
-- Function return values that are references (or contain references) must be connected to (at least) one of the function's arguments using lifetimes. This makes sense, because a reference that is returned cannot being referred to data local to the function, thus it must be referring to some external data that was passed into it. Except for some special cases (lifetime elision rules), the Rust compiler cannot deduce the lifetimes with certainty, so they must be explicitly annotated
+- Function return values that are references (or contain references) must be connected to (at least) one of the function's arguments using lifetimes. This makes sense, because a reference that is returned cannot be referring to data local to the function, thus it must be referring to some external data that was passed into it. Except for some special cases (lifetime elision rules), the Rust compiler cannot deduce the lifetimes with certainty, so they must be explicitly annotated
 - Traits allow you to add type constraints to generics
 - Documentation comments are triple-slashed, ///, and support Markdown for formatting. There's also documentation for contained items, which is started using //!. Running `cargo doc` will build the documentation
 - Some typical documentation sections are: Examples, Panics, Errors and Safety
